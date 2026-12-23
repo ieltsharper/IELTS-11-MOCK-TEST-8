@@ -1,0 +1,177 @@
+{
+ "parts": [
+  {
+   "n": 1,
+   "title": "",
+   "audio": "audio/part1.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 1,
+     "to": 10,
+     "head": "Questions 1–10",
+     "instr": [
+      "Complete the notes below. Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer."
+     ],
+     "html": "<p class=\"n-title\"><strong>INCIDENT REPORT</strong></p><p>Example</p><p>Name: Anna Lumley</p><p>Telephone: [[1]]</p><p>Date of arrival: [[2]]</p><p>Address: 235 [[3]] Road, East sea</p><p>The total value of insurance: $ [[4]]</p><p>Missing items:</p><ul><li>lamps and chairs (not expensive)</li><li>furniture and [[5]]</li><li>a rocking horse, some [[6]] and fruit bowls</li></ul><p>Items ordered:</p><ul><li>a clock</li><li>a [[7]]</li></ul><p>Damaged items:</p><ul><li>the [[8]] needs to be replaced</li><li>a [[9]] of one of the dining chairs are split</li><li>four [[10]] were broken</li></ul>"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "",
+   "audio": "audio/part2.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 11,
+     "to": 13,
+     "head": "Questions 11–13",
+     "instr": [
+      "Label the diagram below.",
+      "Write <strong>NO MORE THAN TWO WORDS</strong> in each gap."
+     ],
+     "img": "img/whale-trip.png",
+     "imgAlt": "Diagram of a whale watching trip with gaps 11 to 13",
+     "html": "<div class=\"diagram-gaps\"><p>[[11]]</p><p>[[12]]</p><p>[[13]]</p></div>"
+    },
+    {
+     "type": "html",
+     "from": 14,
+     "to": 16,
+     "head": "Questions 14–16",
+     "instr": [
+      "Complete the table below",
+      "Write <strong>ONE WORD ONLY</strong> in each gap:"
+     ],
+     "html": "<p class=\"n-title\"><strong>Whale identification chart</strong></p><div class=\"tablewrap\"><table class=\"qtable\"><tr><th></th><th>Color</th><th>size</th><th>General characteristics</th></tr><tr><td>Dolphins</td><td>Grey</td><td>1 - 2 metres</td><td>• Swim fast<br>• Playful<br>• [[14]]</td></tr><tr><td>Orcas &amp; Killer whales</td><td>Black and white</td><td>7 - 8 metres</td><td>• [[15]] hunters<br>• Eat fish, seals and other whales</td></tr><tr><td>Grey whales</td><td>Grey</td><td>14 metres</td><td>• [[16]] …<br>• Filter feeders, eat shrimp<br>• Distinctive tail fins</td></tr></table></div>"
+    },
+    {
+     "type": "html",
+     "from": 17,
+     "to": 20,
+     "head": "Questions 17–20",
+     "instr": [
+      "Write <strong>ONE WORD ONLY</strong> in each gap"
+     ],
+     "html": "<p class=\"n-title\"><strong>Advice for Participants on Whale Watching Excursions</strong></p><ul><li>For a smooth ride, sit in the middle near the boat’s [[17]]</li><li>Watch the waves and hold onto the [[18]]</li><li>Survival suits are [[19]] in colour for maximum visibility.</li><li>For seasickness: Place a patch on your wrist instead of taking [[20]]</li></ul>"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "",
+   "audio": "audio/part3.mp3",
+   "groups": [
+    {
+     "type": "multi",
+     "from": 21,
+     "to": 22,
+     "head": "Questions 21 and 22",
+     "instr": [
+      "Choose <strong>TWO</strong> letters, <strong>A-E</strong>."
+     ],
+     "prompt": "Which TWO points do the students most frequently make about their music background before entering music schools?",
+     "options": {
+      "A": "they had composed songs",
+      "B": "they had relevant music qualifications",
+      "C": "they played more than one instrument",
+      "D": "they had played in public",
+      "E": "they had piano lessons"
+     }
+    },
+    {
+     "type": "multi",
+     "from": 23,
+     "to": 24,
+     "head": "Questions 23 and 24",
+     "instr": [
+      "Choose <strong>TWO</strong> letters, <strong>A-E</strong>."
+     ],
+     "prompt": "Which TWO points do the students most frequently make about their music practice?",
+     "options": {
+      "A": "they practised alone",
+      "B": "they practised every day",
+      "C": "they were motivated by fear",
+      "D": "they did not have enough practice",
+      "E": "they enjoyed the challenge of playing complex pieces"
+     }
+    },
+    {
+     "type": "multi",
+     "from": 25,
+     "to": 26,
+     "head": "Questions 25 and 26",
+     "instr": [
+      "Choose <strong>TWO</strong> letters, <strong>A-E</strong>."
+     ],
+     "prompt": "Which TWO points do the students most frequently make about playing pieces that would be assessed?",
+     "options": {
+      "A": "they liked to hear others playing the same piece",
+      "B": "they wanted to play unknown pieces",
+      "C": "they played a piece by memory",
+      "D": "they played a piece selected by the tutor",
+      "E": "they played technical pieces"
+     }
+    },
+    {
+     "type": "box",
+     "from": 27,
+     "to": 30,
+     "head": "Questions 27–30",
+     "instr": [
+      "What comment do the students make about the following practice?",
+      "Choose <strong>FOUR</strong> answers from the box and write the correct letter, <strong>A-G</strong>, next to Questions 27-30."
+     ],
+     "boxTitle": "Comments",
+     "options": {
+      "A": "it is beneficial",
+      "B": "it is challenging but also enjoyable",
+      "C": "it helps to boost confidence",
+      "D": "it is pleasant to hear",
+      "E": "it is time-consuming",
+      "F": "need to work effectively with others",
+      "G": "it happens infrequently"
+     },
+     "after": false,
+     "items": [
+      {
+       "n": 27,
+       "t": "Play solo"
+      },
+      {
+       "n": 28,
+       "t": "Choose a piece to play"
+      },
+      {
+       "n": 29,
+       "t": "Play different musical genres"
+      },
+      {
+       "n": 30,
+       "t": "Play duet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "",
+   "audio": "audio/part4.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 31,
+     "to": 40,
+     "head": "Questions 31–40",
+     "instr": [
+      "Complete the notes below.",
+      "Write <strong>ONE WORD ONLY</strong> for each answer."
+     ],
+     "html": "<p class=\"n-title\"><strong>Economics and Trust</strong></p><p>Trust relies on the stranger’s [[31]]</p><p>The understanding of trust can reduce [[32]]</p><p class=\"n-h\"><strong>How to measure trust</strong></p><p>People’s ability of recognising a person’s [[33]]</p><p>Oxytocin will be released when [[34]] occurs.</p><p>Experiments: two participants</p><p>The first participant decides whether to lend the money or not.</p><p>The second participant has no [[35]] to return the money.</p><p>Trust involves a [[36]] - so it is conditional.</p><p>If animals have [[37]] they will be seen to have oxytocin.</p><p class=\"n-h\"><strong>Nash equilibrium</strong></p><p>Participants have no [[38]] that the other person would change his or her decision.</p><p>People under stress have [[39]] levels of oxytocin.</p><p>Oxytocin is a social [[40]]</p>"
+    }
+   ]
+  }
+ ]
+}
